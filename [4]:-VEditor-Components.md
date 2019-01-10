@@ -77,6 +77,9 @@ VEditorOpenGraphNode is basic open graph cell
 [example usage](https://github.com/GeekTree0101/VEditorKit/wiki/%5B3%5D:-VEditorNode#example)
 
 # VEditorTypingControlNode
+
+<img src="https://github.com/GeekTree0101/VEditorKit/blob/master/screenshots/typingControl.gif" height=200px/>
+
 ```swift
 open class VEditorTypingControlNode: ASButtonNode {
     
