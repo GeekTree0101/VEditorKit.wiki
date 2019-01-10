@@ -1,7 +1,7 @@
 # Intro
 
 
-# STEP1: Create ViewController
+# 1. Create ViewController
 > Case 1: Texture(AsyncDisplayKit)
 ```swift
 class VC: ASViewController<VEditorNode> {
@@ -21,7 +21,7 @@ class VC: UIViewController {
 }
 ```
 
-# STEP2: Inherit VEditorNodeDelegate
+# 2. Inherit VEditorNodeDelegate
 
 ```swift
 // MARK: VEditotKit EditorNodeDelegate
@@ -36,9 +36,13 @@ public protocol VEditorNodeDelegate: class {
 }
 ```
 - getRegisterTypingControls: You have to return Array of VEditorTypingControlNode subclass or class
+> VEditorTypingControlNode의 subclass또는 객체의 버튼들을 반환합니다.
 - dismissKeyboardNode: Keyboard dismiss controlNode
+> 키보드를 Dismiss하는 버튼을 반환합니다.
 - placeholderCellNode: return placeholderNode (VEditorMediaPlaceholderNode subclass)
-- contentCellNode: return contentNode
+> 서버단에서 네트워크콜이 필요한 Content에 대한 Placeholder를 반환합니다. 서버호출 성공 및 실패시 내부적으로 교체 및 삭제됩니다.
+- contentCellNode: return content cell object such as attributedString, image, video etc
+> AttributedString, Image, Video 등등의 Cell을 반환합니다.
 
 ### Example
 ```swift
@@ -87,7 +91,7 @@ extension VC: VEditorNodeDelegate {
 
 
 
-# STEP3: Convenience editor manage methods
+# 3. Convenience editor manage methods
 
 ### fetchNewContent or fetchNewContents 
 ```swift
