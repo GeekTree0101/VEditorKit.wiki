@@ -1,4 +1,7 @@
-# Define
+# Intro
+VEditorKit Text Styling built on BonMot https://github.com/Raizlabs/BonMot
+It is really beautiful, easy attributed strings 3rd-party library in Swift
+
 ```swift
 // MARK: - VEditorKit Editor Rule
 public protocol VEditorRule {
