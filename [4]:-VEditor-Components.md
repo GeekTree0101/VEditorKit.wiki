@@ -101,6 +101,22 @@ open class VEditorTypingControlNode: ASButtonNode {
 - isExternalHandler: [Regex Text Attribute Apply Delegate](https://github.com/GeekTree0101/VEditorKit/wiki/%5B5%5D.-VEditor-Regex-Text-Atttribute-Apply-Delegate)
 
 # VEditorTextCellNode
-Under construction…
+```swift
 
+open class VEditorTextCellNode: ASCellNode {
 
+    public required init(isEdit: Bool,
+                         placeholderText: NSAttributedString?,
+                         attributedText: NSAttributedString,
+                         rule: VEditorRule,
+                         regexDelegate: VEditorRegexApplierDelegate? = nil,
+                         automaticallyGenerateLinkPreview: Bool = false) {
+```
+- isEdit: Edit mode
+- placeholderText: Text placeholder
+- attributedText: Parsed attributed text
+- rule: [Editor Rule](https://github.com/GeekTree0101/VEditorKit/wiki/%5B2%5D:-Editor-Rule)
+- regexDelegate: [Regex Delegate Example](https://github.com/GeekTree0101/VEditorKit/wiki/%5B5%5D.-VEditor-Regex-Text-Atttribute-Apply-Delegate)
+- automaticallyGenerateLinkPreview: If you set Yes, than will make link preview after typing link
+
+<img src="https://github.com/GeekTree0101/VEditorKit/raw/master/screenshots/placeholder.gif" height=400px />
