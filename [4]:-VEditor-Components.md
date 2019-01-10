@@ -53,7 +53,20 @@ init(xmlTag: String, url: URL) {
 ```
 
 # VEditorDeleteMediaNode
-Under construction…
+<img src="https://github.com/GeekTree0101/VEditorKit/blob/master/screenshots/resource2.jpg" height=300px/>
+
+```swift
+open class VEditorDeleteMediaNode: ASControlNode {
+    
+    open lazy var deleteButtonNode: ASControlNode
+    open lazy var closeIconNode: ASImageNode
+    open let deleteColor: UIColor
+    open let deleteIconImage: UIImage?
+    
+    public init(_ color: UIColor, deleteIconImage: UIImage?) { }
+}
+```
+
 
 # VEditorOpenGraphNode
 VEditorOpenGraphNode is basic open graph cell
