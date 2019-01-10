@@ -2,11 +2,11 @@
 - [VEditorMediaNode](https://github.com/GeekTree0101/VEditorKit/wiki/%5B4%5D:-VEditor-Components#veditormedianode)
   - VEditorImageNode
   - VEditorVideoNode 
-- VEditorMediaPlaceholderNode
-- VEditorDeleteMediaNode
-- VEditorOpenGraphNode
-- VEditorTypingControlNode
-- VEditorTextCellNode
+- [VEditorMediaPlaceholderNode](https://github.com/GeekTree0101/VEditorKit/wiki/%5B4%5D:-VEditor-Components#veditormediaplaceholdernode)
+- [VEditorDeleteMediaNode](https://github.com/GeekTree0101/VEditorKit/wiki/%5B4%5D%3A-VEditor-Components/_edit#veditordeletemedianode)
+- [VEditorOpenGraphNode](https://github.com/GeekTree0101/VEditorKit/wiki/%5B3%5D:-VEditorNode#example)
+- [VEditorTypingControlNode](https://github.com/GeekTree0101/VEditorKit/wiki/%5B4%5D%3A-VEditor-Components/_edit#veditortypingcontrolnode)
+- [VEditorTextCellNode](https://github.com/GeekTree0101/VEditorKit/wiki/%5B4%5D%3A-VEditor-Components/_edit#veditortextcellnode)
   - VEditorTextNode
     - VEditorTextStorage
   
