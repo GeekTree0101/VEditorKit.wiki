@@ -34,6 +34,8 @@ public protocol VEditorRule {
 - activeTypingXMLs: return activeTypingXMLs base on inactiveXML (TypingControl will be selected)
 
 # Example
+<img src="https://github.com/GeekTree0101/VEditorKit/blob/master/screenshots/typingControl.gif"/>
+
 ```swift
 
 
