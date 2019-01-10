@@ -16,6 +16,8 @@ If you make VEditorMediaNode subclass <br/>
 you will got advantage about delete & textInsertion automatically binding on VEditorNode
 you don't care delete & text insertion indexPath calculate
 
+<img src="https://github.com/GeekTree0101/VEditorKit/raw/master/screenshots/test3.gif" height=400px/>
+
 # VEditorMediaPlaceholderNode
 <img src="https://github.com/GeekTree0101/VEditorKit/blob/master/screenshots/resource1.jpg" height=300px/>
 
