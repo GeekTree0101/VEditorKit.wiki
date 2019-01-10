@@ -159,3 +159,18 @@ let cell = node.loadActiveTextCellNode()
 > Building XMLString from Editor Contents with EditorRule. you can make capsuled xmlString with packageTag
 > 에디터의 모든 컨텐츠를 룰에 따라서 XMLString으로 빌드합니다. 또한 packageTag를 정의해서 캡슐화할 수 있습니다.
 
+# 4. Build XML Tip
+```
+let node: VEditorNode = ....
+
+// STEP 1: synchronize contents
+self.node.synchronizeFetchContents { [weak self] () in
+            
+            // STEP 2: build XML
+            guard let output = self?.node.buildXML(packageTag: "content") else {
+                return
+            }
+            let vc = XMLViewController.init(output)
+            self?.navigationController?.pushViewController(vc, animated: true)
+        }
+```
