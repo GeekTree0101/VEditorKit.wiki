@@ -205,5 +205,48 @@ struct EditorRule: VEditorRule {
 }
 ```
 
+# VEditorMediaContent
+```
+<img src=\"https://rawImage.intro.png\" width=\"500\" height=\"500\"/>
+```
+Image xml has 3 kinds of attributes such as width, height, sourceURL(src)
+At first you have to make VEditorMediaContent inherited content for image
+```swift
+class VImageContent: VEditorMediaContent {
+    
+    var xmlTag: String
+    
+    var url: URL?
+    var width: CGFloat
+    var height: CGFloat
+    
+    var ratio: CGFloat {
+        return height / width
+    }
+    
+    required init(_ xmlTag: String, attributes: [String : String]) {
+        self.xmlTag = xmlTag
+        self.url = URL(string: attributes["src"] ?? "")
+        self.width = CGFloat(Int(attributes["width"] ?? "") ?? 1)
+        self.height = CGFloat(Int(attributes["height"] ?? "") ?? 1)
+    }
+    
+    func parseAttributeToXML() -> [String : String] {
+        return ["src": url?.absoluteString ?? "",
+                "width": "\(Int(width))",
+                "height": "\(Int(height))"]
+    }
+}
+```
 
-
+And you just define it on Editor Rule build methods
+```swift
+    func build(_ xmlTag: String, attributes: [String : String]) -> VEditorMediaContent? {
+      
+        switch xmlTag {
+        case "img":
+            return VImageContent(xmlTag, attributes: attributes)
+        default: return nil
+        }
+    }
+```
