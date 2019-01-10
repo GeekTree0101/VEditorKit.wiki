@@ -13,6 +13,7 @@ It is really beautiful, easy attributed strings 3rd-party library in Swift
 [NSAttributedString, VEditorMediaContent, NSAttributedString]
 ```
 
+# Rule
 ```swift
 // MARK: - VEditorKit Editor Rule
 public protocol VEditorRule {
