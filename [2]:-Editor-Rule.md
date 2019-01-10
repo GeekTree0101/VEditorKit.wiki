@@ -13,6 +13,28 @@ It is really beautiful, easy attributed strings 3rd-party library in Swift
 [NSAttributedString, VEditorMediaContent, NSAttributedString]
 ```
 
+VEditorKit offers 3 kind of content
+- NSAttributedString
+- VEditorMediaContent
+- VEditorPlaceholderContent
+```swift
+extension NSAttributedString: VEditorContent { }
+
+public protocol VEditorMediaContent: VEditorContent {
+    
+    var xmlTag: String { get }
+    init(_ xmlTag: String, attributes: [String: String])
+    func parseAttributeToXML() -> [String: String] // parseto xml attribute from media content
+}
+
+public struct VEditorPlaceholderContent: VEditorContent {
+    public var xmlTag: String
+    public var model: Any
+}
+```
+
+
+
 # Rule
 ```swift
 // MARK: - VEditorKit Editor Rule
