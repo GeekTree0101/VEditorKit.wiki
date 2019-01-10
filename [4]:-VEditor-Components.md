@@ -21,10 +21,29 @@ Under construction…
 Under construction…
 
 # VEditorOpenGraphNode
-Under construction…
+VEditorOpenGraphNode is basic open graph cell
+[example usage](https://github.com/GeekTree0101/VEditorKit/wiki/%5B3%5D:-VEditorNode#example)
 
 # VEditorTypingControlNode
-Under construction…
+```swift
+open class VEditorTypingControlNode: ASButtonNode {
+    
+    public var typingStyle: VEditorStyle
+    public let xmlTag: String
+    public let rule: VEditorRule
+    public let isBlockStyle: Bool
+    public let isExternalHandler: Bool
+    
+    public init(_ xmlTag: String,
+                rule: VEditorRule,
+                isBlockStyle: Bool = false,
+                isExternalHandler: Bool = false) {
+```
+- typingStyle: Typing Attribute Style Object
+- xmlTag: Typing Identifier
+- rule: [Editor Rule](https://github.com/GeekTree0101/VEditorKit/wiki/%5B2%5D:-Editor-Rule)
+- isBlockStyle: Heading, Quote etc. In this case, selectedRange will convert to paragraphRange and use it
+- isExternalHandler: Just follow VEditor Regex Text Atttribute Apply Delegate
 
 # VEditorTextCellNode
 Under construction…
