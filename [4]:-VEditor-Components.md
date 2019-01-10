@@ -16,6 +16,7 @@ Under construction…
 
 # VEditorMediaPlaceholderNode
 <img src="https://github.com/GeekTree0101/VEditorKit/blob/master/screenshots/resource1.jpg" height=300px/>
+
 ```swift
 
 open class VEditorMediaPlaceholderNode: ASCellNode {
@@ -27,8 +28,11 @@ open class VEditorMediaPlaceholderNode: ASCellNode {
     public func onFailed() { ... }
 }
 ```
+
 You just handle onSuccess or onFailed method after network call
-#### for example
+
+#### For example
+
 ```swift
 init(xmlTag: String, url: URL) {
         super.init(xmlTag: xmlTag)
