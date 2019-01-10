@@ -15,7 +15,38 @@
 Under construction…
 
 # VEditorMediaPlaceholderNode
-Under construction…
+<img src="https://github.com/GeekTree0101/VEditorKit/blob/master/screenshots/resource1.jpg" height=300px/>
+```swift
+
+open class VEditorMediaPlaceholderNode: ASCellNode {
+    
+    public init(xmlTag: String) { ... }
+ 
+    public func onSuccess(_ replaceContent: VEditorMediaContent) { ... }
+    
+    public func onFailed() { ... }
+}
+```
+You just handle onSuccess or onFailed method after network call
+#### for example
+```swift
+init(xmlTag: String, url: URL) {
+        super.init(xmlTag: xmlTag)
+        
+        MockService
+            .getOgObject(url)
+            .subscribe(onNext: { [weak self] attributes in
+                guard let `self` = self else {
+                    fatalError()
+                }
+                let replaceContent = VOpenGraphContent(self.xmlTag,
+                                                       attributes: attributes)
+                self.onSuccess(replaceContent)
+                }, onError: { [weak self] _ in
+                    self?.onFailed()
+            }).disposed(by: disposeBag)
+    }
+```
 
 # VEditorDeleteMediaNode
 Under construction…
