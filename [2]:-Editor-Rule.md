@@ -3,6 +3,15 @@ VEditorKit Text Styling built on BonMot https://github.com/Raizlabs/BonMot
 It is really beautiful, easy attributed strings 3rd-party library in Swift
 > VEditorKit의 텍스트 스타일을 다루는 모든 기능 및 요소에 대해서는 BonMot을 기반으로 개발되었습니다.
 
+# Principle
+- Input: Parse XMLString with Editor Rule
+```
+ <contnet><p>hello world</p><img src="....."/><p>end</p></content>
+```
+- Output: Array of VEditorContent
+```
+[NSAttributedString, VEditorMediaContent, NSAttributedString]
+```
 
 ```swift
 // MARK: - VEditorKit Editor Rule
@@ -194,4 +203,6 @@ struct EditorRule: VEditorRule {
     }
 }
 ```
+
+
 
