@@ -104,6 +104,7 @@ extension VC: VEditorNodeDelegate {
 ```
 > You don't need IndexPath calculate, just put MediaAppendScope <br/>
 > IndexPath를 신경쓰지않고 원하는 MediaAppendScope값만 넣으면 MediaContent가 알아서 정확한 위치에 들어갑니다. 
+[More see about media content](https://github.com/GeekTree0101/VEditorKit/wiki/%5B2%5D:-Editor-Rule#veditormediacontent)
 - automatic: will append at last or insert onto ActiveTextView cursor location 
 > 마지막에 붙거나, ActiveTextView가 있으면 cursor의 location에 삽입됩니다.
 - last: append
