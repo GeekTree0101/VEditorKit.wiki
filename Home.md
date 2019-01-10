@@ -8,3 +8,5 @@ VEditorKit provides the most core functionality needed for the editor. Unfortuna
 - ### [How to write Editor Rule?](https://github.com/GeekTree0101/VEditorKit/wiki/%5B2%5D:-Editor-Rule)
 - ### [How to use VEditorNode?](https://github.com/GeekTree0101/VEditorKit/wiki/%5B3%5D:-VEditorNode)
 - ### [VEditorTextNode?](https://github.com/GeekTree0101/VEditorKit/wiki/%5B3%5D:-VEditorTextNode)
+- ### [VEditor Components]()
+- ### [Appy Attribute base on regex pattern](https://github.com/GeekTree0101/VEditorKit/wiki/%5B5%5D.-VEditor-Regex-Text-Atttribute-Apply-Delegate)
