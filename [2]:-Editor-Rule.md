@@ -1,6 +1,8 @@
 # Intro
 VEditorKit Text Styling built on BonMot https://github.com/Raizlabs/BonMot
 It is really beautiful, easy attributed strings 3rd-party library in Swift
+> VEditorKit의 텍스트 스타일을 다루는 모든 기능 및 요소에 대해서는 BonMot을 기반으로 개발되었습니다.
+
 
 ```swift
 // MARK: - VEditorKit Editor Rule
@@ -21,11 +23,13 @@ public protocol VEditorRule {
 ```
 
 ## Setting XML Tag name identifier 
-- allXML: You have to return all of xml-tag cases
-- defaultStyleXMLTag: Default text style attribute
-- linkStyleXMLTag: Link(Article, <a>) XML Tag
+> XML Tag를 정의합니다.
+- allXML: You have to return all of xml-tag cases (XML Builder와 Parser에 필요한 모든 XML Tag를 반환하세요.)
+- defaultStyleXMLTag: Default text style attribute (기본 텍스트 스타일에 해당하는 XML Tag값을 반환합니다.)
+- linkStyleXMLTag: Link(Article, <a>) XML Tag (기본 Link 스타일에 해당하는 XML Tag값을 반환합니다.)
 
-## XML Build & Parse, UITextView TypingAttributes Convenience generator methods 
+## XML Build & Parse, UITextView TypingAttributes Convenience generator methods  
+> XML을 Build하거나 Parse할 때, 텍스트를 입력할 때 필요한 모든 Attributes를 제공 및 가공합니다.
 - paragraphStyle: make text text style attribute with xml-tag attributes base on xml-tag
 - build: make media content object(such as video, image, opengraph and so on) with xml-tag attributes base on xml-tag
 - parseAttributeToXML: Make xml-tag attributes with NSAttributedString attributes
