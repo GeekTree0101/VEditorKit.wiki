@@ -43,7 +43,7 @@ open class VEditorTypingControlNode: ASButtonNode {
 - xmlTag: Typing Identifier
 - rule: [Editor Rule](https://github.com/GeekTree0101/VEditorKit/wiki/%5B2%5D:-Editor-Rule)
 - isBlockStyle: Heading, Quote etc. In this case, selectedRange will convert to paragraphRange and use it
-- isExternalHandler: Just follow VEditor Regex Text Atttribute Apply Delegate
+- isExternalHandler: [Just follow VEditor Regex Text Atttribute Apply Delegate](https://github.com/GeekTree0101/VEditorKit/wiki/%5B5%5D.-VEditor-Regex-Text-Atttribute-Apply-Delegate)
 
 # VEditorTextCellNode
 Under construction…
