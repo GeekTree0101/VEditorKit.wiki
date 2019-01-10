@@ -160,7 +160,7 @@ let cell = node.loadActiveTextCellNode()
 > 에디터의 모든 컨텐츠를 룰에 따라서 XMLString으로 빌드합니다. 또한 packageTag를 정의해서 캡슐화할 수 있습니다.
 
 # 4. Build XML Tip
-```
+```swift
 let node: VEditorNode = ....
 
 // STEP 1: synchronize contents
