@@ -1,5 +1,5 @@
 # Category
-- VEditorMediaNode
+- [VEditorMediaNode](https://github.com/GeekTree0101/VEditorKit/wiki/%5B4%5D:-VEditor-Components#veditormedianode)
   - VEditorImageNode
   - VEditorVideoNode 
 - VEditorMediaPlaceholderNode
